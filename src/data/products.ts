@@ -1,10 +1,13 @@
 export const feedmine = {
   name: "Feedmine",
   summary:
-    "A calmer iOS reader for RSS, podcasts, YouTube, and local news around the world.",
+    "A source-first reader for news, podcasts, video, and independent publishing — no accounts, no ads.",
   description:
-    "A native iOS news and podcast reader that turns RSS, Atom, JSON Feed, podcasts, and YouTube channels into a calmer, source-first feed. It ships with a global catalog of 61,000+ sources across 190+ countries, local search, bookmarks, and exportable collections.",
+    "A native iOS reader that turns RSS, Atom, JSON Feed, podcasts, and YouTube channels into a calm, source-first feed. It ships with a curated catalog of 34,243 sources across 101 countries, local search, circadian theming, bookmarks, collections, and exportable OPML.",
   github: "https://github.com/wsmontes/feedmine",
+  feedsRepo: "https://github.com/wawasoft/feedmine-repo",
+  instagram: "https://www.instagram.com/feedmineapp/",
+  facebook: "https://www.facebook.com/FeedmineApp/",
   status: "in development — iOS app",
   platforms: "iOS 18+",
   license: "MIT",
@@ -74,27 +77,50 @@ export const wawaNoteSections = [
 ];
 
 export const feedmineStats = [
-  { label: "Sources", value: "61,000+" },
-  { label: "Countries", value: "190+" },
-  { label: "OPML files", value: "4,534" },
-  { label: "Catalog nodes", value: "12,607" },
+  { label: "Sources", value: "34,243" },
+  { label: "Countries", value: "101" },
+  { label: "OPML files", value: "118" },
+  { label: "Topics", value: "17" },
+];
+
+export const feedmineFormats = [
+  {
+    label: "News & articles",
+    detail: "RSS, Atom, and JSON Feed from publishers, blogs, and newsrooms worldwide.",
+  },
+  {
+    label: "Podcasts",
+    detail: "Audio podcasts from any RSS-based podcast feed, with an in-app player.",
+  },
+  {
+    label: "Video & YouTube",
+    detail: "YouTube channel feeds alongside video podcasts and independent video publishers.",
+  },
+  {
+    label: "Forums & community",
+    detail: "Discussion boards, community forums, and topic-specific conversation feeds.",
+  },
 ];
 
 export const feedmineSections = [
   {
     title: "What it is",
-    body: "Feedmine is a source-first reader for iPhone. It brings articles, podcasts, and YouTube channels into one feed without making the algorithm the main character. You choose the sources, topics, countries, and collections. Feedmine does the fetching, parsing, filtering, saving, and exporting.",
+    body: "Feedmine is an open-source, source-first reader for iPhone, maintained by Wawasoft. It brings articles, podcasts, YouTube channels, video feeds, forums, and independent blogs into one unified feed — without making the algorithm the main character. There are no accounts, no ads in the app, and no black-box ranking. Publishers may include their own ads in their content — that is their business, and Feedmine does not strip or block them. You choose the sources, and Feedmine handles the fetching, parsing, organizing, and exporting.",
   },
   {
     title: "What it does",
-    body: "The app reads RSS, Atom, JSON Feed, podcast feeds, YouTube channel feeds, and pasted links. It includes a large prebuilt catalog, local full-text search, bookmarks, custom lists, saved searches, an in-app reader, OPML import/export, and a scheduler that keeps the feed diverse instead of letting one loud source take over.",
+    body: "Feedmine reads RSS, Atom, JSON Feed, podcast feeds, YouTube channels, and pasted links. A fairness-aware scheduler called Reservoir interleaves sources so no single publisher dominates your feed. The CircadianEngine adjusts typography and palette to the time of day. Tiered full-text search finds matches across sources and tags, saved items, and reading history. Bookmarks, custom collections, saved searches, and OPML import/export round out the toolkit.",
+  },
+  {
+    title: "The catalog",
+    body: "Feedmine ships with a curated catalog of 34,243 sources across 101 countries and 17 topics — news, arts, technology, sports, science, food, travel, music, and more. Each source is content-analyzed for language, format, freshness, and activity level. Sources that go dormant are kept searchable but disabled by default, so your feed stays clean. The catalog is open for community contributions through the feeds repository on GitHub — anyone can propose new sources or updates.",
   },
   {
     title: "Why I'm building it",
-    body: "News discovery has moved into feeds that optimize for retention, outrage, and platform control. I wanted a reader that points back to publishers, makes local and global sources easier to find, and lets people build their own information diet without accounts, ads, or a black-box ranking system.",
+    body: "News discovery has moved into feeds that optimize for retention, outrage, and platform control. Podcast apps push their own exclusives. Video feeds are locked inside YouTube's algorithmic loop. I wanted one reader that points back to publishers, makes local and global sources equally discoverable, and lets people build their own information diet — across formats — without accounts, ads, or a ranking system they can't inspect.",
   },
   {
     title: "Current status",
-    body: "Feedmine is in active development. The app has its main SwiftUI experience, feed engine, SQLite catalog, local search, bookmarks, import pipeline, export tools, and brand system in place. The remaining work is focused on stability, onboarding, dark mode, and App Store polish.",
+    body: "Feedmine is in active development for iOS 18+. The SwiftUI app, feed engine, SQLite catalog, tiered search, bookmarks, OPML import pipeline, export tools, circadian theming, and brand system are all in place. The remaining work is focused on stability, onboarding, dark mode, and App Store readiness.",
   },
 ];
