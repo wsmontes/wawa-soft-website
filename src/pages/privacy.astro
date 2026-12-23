@@ -9,7 +9,7 @@ import { site } from "../data/site";
 >
   <section class="pb-14 pt-16 sm:pt-24">
     <p class="font-mono text-[12px] uppercase tracking-wider text-[#8a8a8a]">
-      Last updated: July 21, 2026
+      Last updated: December 23, 2026
     </p>
     <h1 class="mt-3 text-[28px] font-medium leading-tight tracking-tight text-[#1a1a1a] sm:text-[32px]">
       Privacy
@@ -43,12 +43,13 @@ import { site } from "../data/site";
     <section>
       <h2 class="text-[16px] font-medium text-[#1a1a1a]">Network requests</h2>
       <p class="mt-2 max-w-[620px] text-[15px] leading-relaxed text-[#5c5c5c]">
-        When you read or refresh a source, FeedMine connects directly to the
-        public feed URL or publisher website you chose. Those publishers may
+        FeedMine downloads feeds, images, audio, and pages directly from their
+        publishers, including YouTube and podcast hosts. Those publishers may
         receive normal network information such as your IP address and browser
-        or device details under their own privacy policies. FeedMine also checks
-        its public GitHub catalog for available source updates; this check is
-        lightweight and does not include your reading history or a user profile.
+        or device details under their own privacy policies, and pages you open
+        can set cookies. When you add an Apple Podcasts link, FeedMine asks
+        Apple for that podcast's feed address. None of these requests include
+        your reading history or a user profile.
       </p>
     </section>
 
@@ -58,6 +59,15 @@ import { site } from "../data/site";
         FeedMine does not collect your location. It may use device storage to
         keep downloaded feed data and local reading state, and it supports
         background audio playback for podcasts.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-[16px] font-medium text-[#1a1a1a]">Deleting your data</h2>
+      <p class="mt-2 max-w-[620px] text-[15px] leading-relaxed text-[#5c5c5c]">
+        Clear your reading history or bookmarks in Settings. Deleting the app
+        removes everything it stored on your device. Nothing is held elsewhere,
+        so there is nothing to request from Wawasoft.
       </p>
     </section>
 

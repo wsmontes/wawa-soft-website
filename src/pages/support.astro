@@ -1,0 +1,69 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { site } from "../data/site";
+---
+
+<Layout
+  title="FeedMine support"
+  description="Help with FeedMine, the iPhone reader for news, podcasts, and video."
+>
+  <section class="pb-14 pt-16 sm:pt-24">
+    <h1 class="text-[28px] font-medium leading-tight tracking-tight text-[#1a1a1a] sm:text-[32px]">
+      FeedMine support
+    </h1>
+    <p class="mt-3 max-w-[620px] text-[16px] leading-relaxed text-[#5c5c5c]">
+      Write to
+      <a href={`mailto:${site.email}?subject=FeedMine%20support`} class="font-medium text-[#1a1a1a] underline underline-offset-4 decoration-[#c4bfb4] transition-colors hover:decoration-[#8a8a8a]">
+        {site.email}
+      </a>, or use Settings &gt; Send Feedback in the app.
+    </p>
+  </section>
+
+  <div class="space-y-10 pb-14">
+    <section>
+      <h2 class="text-[16px] font-medium text-[#1a1a1a]">Add a source</h2>
+      <p class="mt-2 max-w-[620px] text-[15px] leading-relaxed text-[#5c5c5c]">
+        Open Add Feeds and paste a website, YouTube channel, podcast, or feed address.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-[16px] font-medium text-[#1a1a1a]">Change what appears</h2>
+      <p class="mt-2 max-w-[620px] text-[15px] leading-relaxed text-[#5c5c5c]">
+        Use Filters for topics, countries, languages, and media type. A preset or curated feed changes which sources come first.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-[16px] font-medium text-[#1a1a1a]">Nothing appears</h2>
+      <p class="mt-2 max-w-[620px] text-[15px] leading-relaxed text-[#5c5c5c]">
+        Check the connection, then clear the filters. A narrow combination of topic, country, and language can have few sources.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-[16px] font-medium text-[#1a1a1a]">An article does not come back</h2>
+      <p class="mt-2 max-w-[620px] text-[15px] leading-relaxed text-[#5c5c5c]">
+        Articles that scrolled past do not return. Clear Read History in Settings lets them appear again.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-[16px] font-medium text-[#1a1a1a]">A podcast does not play</h2>
+      <p class="mt-2 max-w-[620px] text-[15px] leading-relaxed text-[#5c5c5c]">
+        The publisher may have moved or removed the episode. Touch and hold the card and choose Open Episode Page.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-[16px] font-medium text-[#1a1a1a]">Report a source</h2>
+      <p class="mt-2 max-w-[620px] text-[15px] leading-relaxed text-[#5c5c5c]">
+        If a source is offensive, broken, or in the wrong place, send its name to the address below.
+      </p>
+    </section>
+
+    <p class="text-[14px] text-[#6b6b6b]">
+      <a href="/privacy" class="underline underline-offset-4 decoration-[#c4bfb4]">Privacy policy</a>
+    </p>
+  </div>
+</Layout>
