@@ -91,7 +91,7 @@ export const feedmineSections = [
   },
   {
     title: "Why I'm building it",
-    body: "News discovery has moved into feeds that optimize for retention, outrage, and platform control. I wanted a reader that points back to publishers, makes local and global sources easier to find, and lets people build their own information diet without accounts, ads, or a black-box ranking system.",
+    body: "News discovery has moved into feeds that optimize for retention, outrage, and platform control. I wanted a reader that points back to publishers, makes local and global sources easier to find, and lets people build their own information diet without accounts, ads of our own, or a black-box ranking system.",
   },
   {
     title: "Current status",
