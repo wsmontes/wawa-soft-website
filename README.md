@@ -10,7 +10,7 @@ news, podcasts, video, and independent publishing. Wawasoft maintains the app
 and its curated catalog; the source code is available under the MIT License.
 
 - Application source: [wsmontes/feedmine](https://github.com/wsmontes/feedmine)
-- Catalog updates: [wawasoft/feedmine-repo](https://github.com/wawasoft/feedmine-repo)
+- Catalog updates: [wawasoft/feed-repository](https://github.com/wawasoft/feed-repository)
 
 ## Development
 

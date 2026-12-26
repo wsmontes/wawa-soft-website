@@ -3,9 +3,9 @@ export const feedmine = {
   summary:
     "A calmer iOS reader for RSS, podcasts, YouTube, and local news around the world.",
   description:
-    "A native iOS news and podcast reader that turns RSS, Atom, JSON Feed, podcasts, and YouTube channels into a calmer, source-first feed. It ships with a global catalog of 61,000+ sources across 190+ countries, local search, bookmarks, and exportable collections.",
+    "A native iOS news and podcast reader that turns RSS, Atom, JSON Feed, podcasts, and YouTube channels into a calmer, source-first feed. It ships with a global catalog of 77,000+ sources from 101 countries, local search, bookmarks, and exportable collections.",
   github: "https://github.com/wsmontes/feedmine",
-  status: "in development — iOS app",
+  status: "coming soon — iPhone app",
   platforms: "iOS 18+",
   license: "MIT",
   maintainer: "Wawasoft",
@@ -74,16 +74,16 @@ export const wawaNoteSections = [
 ];
 
 export const feedmineStats = [
-  { label: "Sources", value: "61,000+" },
-  { label: "Countries", value: "190+" },
-  { label: "OPML files", value: "4,534" },
-  { label: "Catalog nodes", value: "12,607" },
+  { label: "Sources", value: "77,000+" },
+  { label: "Countries", value: "101" },
+  { label: "OPML files", value: "118" },
+  { label: "Topics", value: "17" },
 ];
 
 export const feedmineSections = [
   {
     title: "What it is",
-    body: "Feedmine is a source-first reader for iPhone. It brings articles, podcasts, and YouTube channels into one feed without making the algorithm the main character. You choose the sources, topics, countries, and collections. Feedmine does the fetching, parsing, filtering, saving, and exporting.",
+    body: "Feedmine is a source-first reader for iPhone. It brings articles, podcasts, and YouTube channels into one feed that you control. You choose the sources, topics, countries, and collections. Feedmine does the fetching, parsing, filtering, saving, and exporting.",
   },
   {
     title: "What it does",
@@ -95,6 +95,6 @@ export const feedmineSections = [
   },
   {
     title: "Current status",
-    body: "Feedmine is in active development. The app has its main SwiftUI experience, feed engine, SQLite catalog, local search, bookmarks, import pipeline, export tools, and brand system in place. The remaining work is focused on stability, onboarding, dark mode, and App Store polish.",
+    body: "Feedmine 1.0 is with App Review and will be free on the App Store. The next update opens with sources chosen by hand, works with Siri, and keeps its list of sources up to date by itself.",
   },
 ];
